@@ -1,23 +1,25 @@
 <div align="center">
 
-# TEMPLATE-AppImage 🐧
+# Ignition-AppImage 🔥
 
-[![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/TEMPLATE-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/TEMPLATE-AppImage/releases/latest)
-[![CI Build Status](https://github.com/pkgforge-dev/TEMPLATE-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/pkgforge-dev/TEMPLATE-AppImage/releases/latest)
-[![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/TEMPLATE-AppImage)](https://github.com/pkgforge-dev/TEMPLATE-AppImage/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/butter-fly04/Ignition-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/butter-fly04/Ignition-AppImage/releases/latest)
+[![CI Build Status](https://github.com/butter-fly04/Ignition-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/butter-fly04/Ignition-AppImage/releases/latest)
+[![Latest Stable Release](https://img.shields.io/github/v/release/butter-fly04/Ignition-AppImage)](https://github.com/butter-fly04/Ignition-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/pkgforge-dev.png" width="128" />
+  <img src="https://raw.githubusercontent.com/flattool/ignition/main/data/icons/hicolor/scalable/apps/io.github.flattool.Ignition.svg" width="128" />
 </p>
 
 
 | Latest Stable Release | Upstream URL |
 | :---: | :---: |
-| [Click here](https://github.com/pkgforge-dev/TEMPLATE-AppImage/releases/latest) | [Click here](https://github.com/pkgforge-dev/Anylinux-AppImages) |
+| [Click here](https://github.com/butter-fly04/Ignition-AppImage/releases/latest) | [Click here](https://github.com/flattool/ignition) |
 
 </div>
 
 ---
+
+Ignition is a GTK4/libadwaita app for managing startup applications and scripts on Freedesktop Linux distributions.
 
 AppImage made using [quick-sharun](https://github.com/pkgforge-dev/Anylinux-AppImages/blob/main/useful-tools/quick-sharun.sh), which makes it extremely easy to turn any binary into a portable package reliably without using containers or similar tricks. 
 
